@@ -1,0 +1,50 @@
+programa {
+
+    // ===============================
+    // CONTADOR DE NÚMEROS PRIMOS
+    // ===============================
+
+    inteiro limite;
+    inteiro numero;
+    inteiro divisor;
+    inteiro resto;
+    inteiro ehPrimo;
+    inteiro totalPrimos;
+
+    limite = 10;        // vamos contar primos até 10
+    numero = 2;
+    totalPrimos = 0;
+
+    // Enquanto numero <= limite
+    // Reescrito como: numero < limite + 1
+    enquanto (numero < limite + 1) {
+
+        divisor = 2;
+        ehPrimo = 1;    // 1 = verdadeiro, 0 = falso
+
+        // Testa divisores menores que o número
+        enquanto (divisor < numero) {
+
+            resto = numero;
+
+            // Simula resto da divisão: resto -= divisor
+            enquanto (resto > 0) {
+                resto = resto - divisor;
+            }
+
+            // Se resto == 0, não é primo
+            se (resto == 0) {
+                ehPrimo = 0;
+            }
+
+            divisor = divisor + 1;
+        }
+
+        // Se for primo, incrementa contador
+        se (ehPrimo == 1) {
+            totalPrimos = totalPrimos + 1;
+        }
+
+        numero = numero + 1;
+    }
+}

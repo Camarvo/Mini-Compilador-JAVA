@@ -1,0 +1,118 @@
+programa {
+
+    // ==================================================
+    // DECLARAÇÃO DE VARIÁVEIS
+    // Testa:
+    //  - Reconhecimento de tipos
+    //  - Tabela de símbolos
+    //  - Declaração válida no escopo global
+    // ==================================================
+
+    inteiro a;
+    inteiro b;
+    inteiro c;
+    inteiro resultado;
+
+
+    // ==================================================
+    // ATRIBUIÇÕES SIMPLES
+    // Testa:
+    //  - Atribuição de valores literais
+    //  - Compatibilidade de tipos
+    // ==================================================
+
+    a = 2;
+    b = 3;
+    c = 4;
+
+
+    // ==================================================
+    // EXPRESSÕES ARITMÉTICAS SIMPLES
+    // Testa:
+    //  - Uso de variáveis em expressões
+    //  - Operador +
+    //  - Avaliação de expressão binária
+    // ==================================================
+
+    resultado = a + b;
+    resultado = resultado + c;
+
+
+    // ==================================================
+    // ESTRUTURA CONDICIONAL: SE / SENAO
+    // Testa:
+    //  - Operadores relacionais
+    //  - Condição lógica válida
+    //  - Blocos com chaves
+    //  - Caminho verdadeiro e falso
+    // ==================================================
+
+    se (resultado > 0) {
+        resultado = resultado + 10;
+    } senao {
+        resultado = resultado - 10;
+    }
+
+
+    // ==================================================
+    // DECLARAÇÃO E USO DE VARIÁVEL DE CONTROLE
+    // Testa:
+    //  - Declaração após comandos
+    //  - Novo símbolo no escopo global
+    // ==================================================
+
+    inteiro contador;
+    contador = 5;
+
+
+    // ==================================================
+    // ESTRUTURA DE REPETIÇÃO: ENQUANTO
+    // Testa:
+    //  - Condição relacional válida
+    //  - Atualização da variável de controle
+    //  - Execução de laço
+    // ==================================================
+
+    enquanto (contador > 0) {
+        resultado = resultado + contador;
+        contador = contador - 1;
+    }
+
+
+    // ==================================================
+    // BLOCO CONDICIONAL COM ESCOPO INTERNO
+    // Testa:
+    //  - Escopo de variáveis
+    //  - Declaração dentro de bloco
+    // ==================================================
+
+    se (a > 0) {
+        inteiro temp;
+        temp = a + b;
+
+
+        // ==============================================
+        // LAÇO ENQUANTO ANINHADO
+        // Testa:
+        //  - Estruturas aninhadas
+        //  - Uso correto de variáveis locais
+        // ==============================================
+
+        enquanto (temp > 0) {
+            temp = temp - 1;
+            resultado = resultado + 1;
+        }
+    }
+
+
+    // ==================================================
+    // EXPRESSÃO ARITMÉTICA COMPOSTA E PARÊNTESES
+    // Testa:
+    //  - Precedência de operadores
+    //  - Uso de parênteses
+    //  - Expressões mais complexas
+    // ==================================================
+
+    resultado = (a + b) + (c + resultado);
+
+}

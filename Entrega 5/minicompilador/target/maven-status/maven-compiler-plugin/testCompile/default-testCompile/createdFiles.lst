@@ -1,0 +1,3 @@
+br\com\javapt\parser\ParserTest.class
+br\com\javapt\lexico\ScannerTest.class
+br\com\javapt\ir\CodeGeneratorTest.class
